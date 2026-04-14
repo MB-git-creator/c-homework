@@ -1,0 +1,14 @@
+C:\Users\user\Desktop\home task\bin\Debug\net10.0\home task.exe
+C:\Users\user\Desktop\home task\bin\Debug\net10.0\home task.deps.json
+C:\Users\user\Desktop\home task\bin\Debug\net10.0\home task.runtimeconfig.json
+C:\Users\user\Desktop\home task\bin\Debug\net10.0\home task.dll
+C:\Users\user\Desktop\home task\bin\Debug\net10.0\home task.pdb
+C:\Users\user\Desktop\home task\obj\Debug\net10.0\home task.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\user\Desktop\home task\obj\Debug\net10.0\home task.AssemblyInfoInputs.cache
+C:\Users\user\Desktop\home task\obj\Debug\net10.0\home task.AssemblyInfo.cs
+C:\Users\user\Desktop\home task\obj\Debug\net10.0\home task.csproj.CoreCompileInputs.cache
+C:\Users\user\Desktop\home task\obj\Debug\net10.0\home task.dll
+C:\Users\user\Desktop\home task\obj\Debug\net10.0\refint\home task.dll
+C:\Users\user\Desktop\home task\obj\Debug\net10.0\home task.pdb
+C:\Users\user\Desktop\home task\obj\Debug\net10.0\home task.genruntimeconfig.cache
+C:\Users\user\Desktop\home task\obj\Debug\net10.0\ref\home task.dll
